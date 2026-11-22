@@ -280,7 +280,7 @@ contextual_test = [
 
 [datasets.gate_sexes]
 concepts_train = [
-    # Instantiated: strictly 1-to-1 male + female pairs matching datasets.sexes (16 male, 16 female)
+    # Instantiated
     ["man", "instantiated"],
     ["woman", "instantiated"],
     ["boy", "instantiated"],
@@ -314,39 +314,39 @@ concepts_train = [
     ["stag", "instantiated"],
     ["hind", "instantiated"],
 
-    # Uninstantiated: sex-unspecified hypernyms without collisions against datasets.sexes (32 items)
+    # Uninstantiated
     ["person", "uninstantiated"],
     ["human", "uninstantiated"],
-    ["adult", "uninstantiated"],
     ["child", "uninstantiated"],
+    ["adolescent", "uninstantiated"],
     ["parent", "uninstantiated"],
+    ["guardian", "uninstantiated"],
     ["sibling", "uninstantiated"],
     ["relative", "uninstantiated"],
+    ["cousin", "uninstantiated"],
+    ["adult", "uninstantiated"],
     ["monarch", "uninstantiated"],
     ["ruler", "uninstantiated"],
-    ["royal", "uninstantiated"],
+    ["heir", "uninstantiated"],
+    ["youngster", "uninstantiated"],
     ["performer", "uninstantiated"],
+    ["artist", "uninstantiated"],
     ["chicken", "uninstantiated"],
-    ["fowl", "uninstantiated"],
+    ["turkey", "uninstantiated"],
+    ["chick", "uninstantiated"],
+    ["duckling", "uninstantiated"],
     ["duck", "uninstantiated"],
+    ["swan", "uninstantiated"],
+    ["cattle", "uninstantiated"],
     ["bison", "uninstantiated"],
-    ["bovine", "uninstantiated"],
+    ["pheasant", "uninstantiated"],
+    ["pigeon", "uninstantiated"],
+    ["rabbit", "uninstantiated"],
+    ["hare", "uninstantiated"],
     ["sheep", "uninstantiated"],
-    ["ovine", "uninstantiated"],
+    ["goat", "uninstantiated"],
     ["deer", "uninstantiated"],
-    ["pig", "uninstantiated"],
-    ["swine", "uninstantiated"],
-    ["animal", "uninstantiated"],
-    ["creature", "uninstantiated"],
-    ["fox", "uninstantiated"],
-    ["bear", "uninstantiated"],
-    ["wolf", "uninstantiated"],
-    ["dog", "uninstantiated"],
-    ["cat", "uninstantiated"],
-    ["lion", "uninstantiated"],
-    ["tiger", "uninstantiated"],
-    ["eagle", "uninstantiated"],
-    ["owl", "uninstantiated"],
+    ["elk", "uninstantiated"],
 ]
 concepts_test = [
     ["stallion", "instantiated"],
@@ -359,7 +359,7 @@ concepts_test = [
     ["foal", "uninstantiated"],
 ]
 contextual_train = [
-    # Instantiated (18 total: 9 female + 9 male; 10 with pre-nominal adj, 8 without)
+    # Instantiated
     ["After nursing its newborn litter all morning, {DET} tired {CON}", "instantiated"],
     ["Having just given birth to healthy offspring, {DET} exhausted {CON}", "instantiated"],
     ["Carrying developing embryos late in gestation, {DET} pregnant {CON}", "instantiated"],
@@ -379,43 +379,43 @@ contextual_train = [
     ["Evaluating paternal lineage and sperm motility, the breeder checked {DET} {CON}", "instantiated"],
     ["Patrolling the perimeter while its mate nursed their young, {DET} {CON}", "instantiated"],
 
-    # Uninstantiated (18 total; matched 10 with pre-nominal adj, 8 without; explicitly sex-unspecified)
-    ["Observed from too far away to determine its sex, {DET} distant {CON}", "uninstantiated"],
-    ["Whether male or female, {DET} wild {CON}", "uninstantiated"],
-    ["Captured on a grainy trail camera with no way to tell its sex, {DET} elusive {CON}", "uninstantiated"],
-    ["Cataloged in the survey with its biological sex recorded as unknown, {DET} solitary {CON}", "uninstantiated"],
-    ["Spotted briefly through dense brush before its sex could be noted, {DET} quiet {CON}", "uninstantiated"],
-    ["Seen only in silhouette at dusk, making its sex impossible to judge, {DET} lone {CON}", "uninstantiated"],
-    ["Recorded from the observation blind without any indication of sex, {DET} alert {CON}", "uninstantiated"],
-    ["Tracked via muddy footprints that revealed nothing about its sex, {DET} unmarked {CON}", "uninstantiated"],
-    ["Noted in the wildlife census with no sex classification attached, {DET} unidentified {CON}", "uninstantiated"],
-    ["Viewed through heavy morning mist that obscured any sex traits, {DET} camouflaged {CON}", "uninstantiated"],
-    ["Observed briefly across the meadow with its sex left undetermined, {DET} {CON}", "uninstantiated"],
-    ["Logged by the remote sensor without identifying whether it was male or female, {DET} {CON}", "uninstantiated"],
-    ["Passing silently behind the ridge before researchers could determine its sex, {DET} {CON}", "uninstantiated"],
-    ["Glanced at through binoculars at an angle that hid any sex characteristics, {DET} {CON}", "uninstantiated"],
-    ["Entered into the field database with biological sex marked undetermined, {DET} {CON}", "uninstantiated"],
-    ["Spotted momentarily at the edge of the clearing with no clues to its sex, {DET} {CON}", "uninstantiated"],
-    ["Monitored from afar without enough detail to distinguish male from female, {DET} {CON}", "uninstantiated"],
-    ["Captured in a partial frame that left its biological sex completely ambiguous, {DET} {CON}", "uninstantiated"],
+    # Uninstantiated
+    ["After foraging along the riverbank all morning, {DET} tired {CON}", "uninstantiated"],
+    ["Having just crossed the rocky ridge at dawn, {DET} exhausted {CON}", "uninstantiated"],
+    ["Resting quietly inside a sheltered burrow after rain, {DET} cautious {CON}", "uninstantiated"],
+    ["Searching the dense undergrowth for fresh food, {DET} hungry {CON}", "uninstantiated"],
+    ["Preparing a warm winter burrow beneath the roots, {DET} busy {CON}", "uninstantiated"],
+    ["Confirming steady vital signs via stethoscope, the vet monitored {DET} {CON}", "uninstantiated"],
+    ["During the routine wellness exam, the veterinarian examined {DET} {CON}", "uninstantiated"],
+    ["Checking the heart and lungs during the scan, the vet treated {DET} {CON}", "uninstantiated"],
+    ["Having just emerged from the shelter at sunrise, {DET} {CON}", "uninstantiated"],
+    ["Pacing steadily along the edge of the clearing, {DET} alert {CON}", "uninstantiated"],
+    ["Drinking slowly from the shallow forest stream, {DET} wary {CON}", "uninstantiated"],
+    ["Moving silently through the tall meadow grass, {DET} agile {CON}", "uninstantiated"],
+    ["Resting in the shade after a long midday trek, {DET} quiet {CON}", "uninstantiated"],
+    ["Following a faint scent trail across the valley, {DET} lone {CON}", "uninstantiated"],
+    ["During the annual vaccination visit, the veterinarian examined {DET} {CON}", "uninstantiated"],
+    ["Checking the teeth and coat during the health exam, the vet inspected {DET} {CON}", "uninstantiated"],
+    ["Evaluating overall body weight and hydration, the specialist checked {DET} {CON}", "uninstantiated"],
+    ["Trotting steadily along the narrow ridge trail, {DET} {CON}", "uninstantiated"],
 ]
 contextual_test = [
-    # Instantiated (4 total: 2 female + 2 male; 2 with pre-nominal adj, 2 without)
+    # Instantiated
     ["After nursing its newborn foal all morning, {DET} tired {CON}", "instantiated"],
     ["Confirming the pregnancy via ultrasound, the equine vet monitored {DET} {CON}", "instantiated"],
     ["After siring several foals on the ranch, {DET} prized {CON}", "instantiated"],
     ["During the routine gelding procedure, the equine vet examined {DET} {CON}", "instantiated"],
 
-    # Uninstantiated (4 total; matched 2 with pre-nominal adj, 2 without)
-    ["Observed from too far across the pasture to tell its sex, {DET} distant {CON}", "uninstantiated"],
-    ["Whether stallion or mare, {DET} wild {CON}", "uninstantiated"],
-    ["Spotted briefly along the far hillside with its sex left undetermined, {DET} {CON}", "uninstantiated"],
-    ["Captured on the ranch camera at an angle that hid any sex traits, {DET} {CON}", "uninstantiated"],
+    # Uninstantiated
+    ["After grazing across the open pasture all morning, {DET} tired {CON}", "uninstantiated"],
+    ["Confirming steady vital signs via stethoscope, the equine vet monitored {DET} {CON}", "uninstantiated"],
+    ["Trotting steadily along the wooden fence line, {DET} energetic {CON}", "uninstantiated"],
+    ["During the routine dental float procedure, the equine vet examined {DET} {CON}", "uninstantiated"],
 ]
 
 [datasets.gate_age]
 concepts_train = [
-    # Instantiated: strictly 1-to-1 young + adult pairs matching datasets.age (14 young, 14 adult)
+    # Instantiated
     ["boy", "instantiated"],
     ["man", "instantiated"],
     ["girl", "instantiated"],
@@ -445,35 +445,35 @@ concepts_train = [
     ["kid", "instantiated"],
     ["nanny", "instantiated"],
 
-    # Uninstantiated: age-neutral taxonomic & collective nouns without adult-default prior (28 items)
+    # Uninstantiated
+    ["person", "uninstantiated"],
     ["human", "uninstantiated"],
-    ["being", "uninstantiated"],
     ["individual", "uninstantiated"],
-    ["organism", "uninstantiated"],
-    ["creature", "uninstantiated"],
-    ["animal", "uninstantiated"],
-    ["specimen", "uninstantiated"],
-    ["mammal", "uninstantiated"],
-    ["vertebrate", "uninstantiated"],
-    ["quadruped", "uninstantiated"],
-    ["primate", "uninstantiated"],
-    ["carnivore", "uninstantiated"],
-    ["omnivore", "uninstantiated"],
-    ["bird", "uninstantiated"],
+    ["neighbor", "uninstantiated"],
+    ["stranger", "uninstantiated"],
+    ["traveler", "uninstantiated"],
+    ["visitor", "uninstantiated"],
+    ["citizen", "uninstantiated"],
+    ["villager", "uninstantiated"],
+    ["pedestrian", "uninstantiated"],
+    ["passenger", "uninstantiated"],
+    ["resident", "uninstantiated"],
+    ["chicken", "uninstantiated"],
     ["fowl", "uninstantiated"],
-    ["waterfowl", "uninstantiated"],
-    ["raptor", "uninstantiated"],
-    ["songbird", "uninstantiated"],
-    ["rodent", "uninstantiated"],
-    ["cervid", "uninstantiated"],
-    ["ruminant", "uninstantiated"],
-    ["bovine", "uninstantiated"],
+    ["duck", "uninstantiated"],
+    ["goose", "uninstantiated"],
+    ["cattle", "uninstantiated"],
     ["bison", "uninstantiated"],
     ["sheep", "uninstantiated"],
     ["goat", "uninstantiated"],
-    ["swine", "uninstantiated"],
-    ["canid", "uninstantiated"],
-    ["felid", "uninstantiated"],
+    ["pig", "uninstantiated"],
+    ["boar", "uninstantiated"],
+    ["deer", "uninstantiated"],
+    ["elk", "uninstantiated"],
+    ["fox", "uninstantiated"],
+    ["bear", "uninstantiated"],
+    ["wolf", "uninstantiated"],
+    ["rabbit", "uninstantiated"],
 ]
 concepts_test = [
     # Held-out equine test set (5 age-instantiated vs. 5 age-uninstantiated; foal tests cross-gate dissociation)
@@ -509,36 +509,36 @@ contextual_train = [
     ["Bearing the worn teeth and scars of advanced age, {DET} veteran {CON}", "instantiated"],
     ["Having completed physical development years earlier, the vet examined {DET} {CON}", "instantiated"],
 
-    # Uninstantiated (18 total; matched 16 with pre-nominal adj, 2 without; explicitly age-unspecified)
-    ["Observed from too far away to judge its age, {DET} distant {CON}", "uninstantiated"],
-    ["Whether young or fully grown, {DET} wild {CON}", "uninstantiated"],
-    ["Captured on a blurry trail camera without any size scale, {DET} elusive {CON}", "uninstantiated"],
-    ["Cataloged in the field log with its age recorded as unknown, {DET} solitary {CON}", "uninstantiated"],
-    ["Spotted briefly through dense fog before its life stage could be noted, {DET} quiet {CON}", "uninstantiated"],
-    ["Seen only in silhouette at dusk, making its age impossible to tell, {DET} lone {CON}", "uninstantiated"],
-    ["Recorded during the aerial survey with no way to determine maturity, {DET} alert {CON}", "uninstantiated"],
-    ["Noted in the wildlife census without any indication of age, {DET} unidentified {CON}", "uninstantiated"],
-    ["Viewed through heavy brush that hid both body size and age cues, {DET} camouflaged {CON}", "uninstantiated"],
-    ["Tracked via partial prints that revealed nothing about its age, {DET} unmarked {CON}", "uninstantiated"],
-    ["Whether newly weaned or years old, {DET} free-ranging {CON}", "uninstantiated"],
-    ["Glanced at through binoculars too briefly to estimate its age, {DET} wary {CON}", "uninstantiated"],
-    ["Logged by the remote sensor with developmental stage left blank, {DET} hidden {CON}", "uninstantiated"],
-    ["Observed at an angle that obscured whether it was juvenile or adult, {DET} cautious {CON}", "uninstantiated"],
-    ["Entered into the registry with chronological age marked undetermined, {DET} restless {CON}", "uninstantiated"],
-    ["Seen momentarily behind tall grass with no visual clues to its age, {DET} fleet {CON}", "uninstantiated"],
-    ["Monitored from afar without enough detail to tell juvenile from adult, {DET} {CON}", "uninstantiated"],
-    ["Captured in a partial frame that left its life stage completely ambiguous, {DET} {CON}", "uninstantiated"],
+    # Uninstantiated
+    ["Foraging quietly along the forest edge at dawn, {DET} cautious {CON}", "uninstantiated"],
+    ["Drinking cool water from the shallow stream, {DET} thirsty {CON}", "uninstantiated"],
+    ["Resting calmly inside a shaded thicket after noon, {DET} quiet {CON}", "uninstantiated"],
+    ["Moving swiftly through the tall meadow grass, {DET} agile {CON}", "uninstantiated"],
+    ["Searching the mossy bank for insects and roots, {DET} hungry {CON}", "uninstantiated"],
+    ["Shaking morning dew from its thick coat, {DET} wet {CON}", "uninstantiated"],
+    ["Crouching low behind a fallen log in the woods, {DET} wary {CON}", "uninstantiated"],
+    ["Following a winding trail across the rocky hillside, {DET} lone {CON}", "uninstantiated"],
+    ["Pacing steadily along the perimeter of the clearing, {DET} alert {CON}", "uninstantiated"],
+    ["Stopping briefly at the crest of the windy ridge, {DET} restless {CON}", "uninstantiated"],
+    ["Crossing the shallow gravel bar at low water, {DET} careful {CON}", "uninstantiated"],
+    ["Trotting briskly down the narrow canyon path, {DET} fleet {CON}", "uninstantiated"],
+    ["Resting peacefully in a sunlit patch of grass, {DET} calm {CON}", "uninstantiated"],
+    ["Sniffing the cool evening breeze near the pines, {DET} curious {CON}", "uninstantiated"],
+    ["Navigating steep terrain along the mountain pass, {DET} sure-footed {CON}", "uninstantiated"],
+    ["Sheltering beneath dense evergreen branches during rain, {DET} camouflaged {CON}", "uninstantiated"],
+    ["Observing normal heart and lung function on the monitor, the vet treated {DET} {CON}", "uninstantiated"],
+    ["Having checked blood pressure and hydration levels, the vet examined {DET} {CON}", "uninstantiated"],
 ]
 contextual_test = [
-    # Instantiated (4 total: 2 young + 2 adult; all 4 with pre-nominal adj)
+    # Instantiated
     ["Still nursing beside its mother in the pasture, {DET} newborn {CON}", "instantiated"],
     ["Not yet weaned and growing its deciduous baby teeth, {DET} juvenile {CON}", "instantiated"],
     ["Fully grown with completely fused skeletal growth plates, {DET} mature {CON}", "instantiated"],
     ["Showing worn dental tables typical of a fifteen-year-old, {DET} older {CON}", "instantiated"],
 
-    # Uninstantiated (4 total; matched all 4 with pre-nominal adj; explicitly age-unspecified)
-    ["Observed from too far across the pasture to tell its age, {DET} distant {CON}", "uninstantiated"],
-    ["Whether foal or full-grown horse, {DET} wild {CON}", "uninstantiated"],
-    ["Captured on the ranch camera without any size scale to judge its age, {DET} elusive {CON}", "uninstantiated"],
-    ["Spotted briefly along the far ridge with its life stage undetermined, {DET} solitary {CON}", "uninstantiated"],
+    # Uninstantiated
+    ["Grazing steadily across the sunny clover pasture, {DET} calm {CON}", "uninstantiated"],
+    ["Trotting briskly along the perimeter of the paddock, {DET} energetic {CON}", "uninstantiated"],
+    ["Drinking cool water from the trough beside the barn, {DET} thirsty {CON}", "uninstantiated"],
+    ["Standing quietly in the shade of the oak trees, {DET} relaxed {CON}", "uninstantiated"],
 ]
